@@ -1,0 +1,9 @@
+{
+  "name": "hermes-launcher",
+  "version": "1.0.0",
+  "description": "Hermes Agent 远程启动器",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  }
+}
